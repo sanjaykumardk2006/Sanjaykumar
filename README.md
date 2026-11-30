@@ -12,7 +12,7 @@ This project is a React + Vite portfolio website for Sanjaykumar D K. It is a fr
 ## 1. Project Overview
 
 The portfolio is a single-page application that presents:
-- a hero section with intro and social 
+- a hero section with intro and social links
 - an about section with skills and tech stack
 - a qualifications section
 - a projects section
